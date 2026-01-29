@@ -1,0 +1,301 @@
+order_id,date,product,category,quantity,price,payment_method,city
+1,2024-07-03,Laptop,Accessories,3.0,99.99,Cash,Vancouver
+2,2024-03-16,Headphones,,5.0,19.99,,Calgary
+3,2024-11-12,Mouse,,5.0,49.99,Debit Card,Calgary
+4,2024-02-08,Mouse,Electronics,2.0,99.99,Credit Card,Vancouver
+5,2024-08-06,Keyboard,Accessories,1.0,49.99,Cash,Montreal
+6,2024-05-26,,Electronics,2.0,999.99,Credit Card,Montreal
+7,2024-12-30,Laptop,,,999.99,Cash,Toronto
+8,2024-11-19,Laptop,Accessories,5.0,,Cash,
+9,2024-11-02,Phone,,1.0,19.99,Online,Vancouver
+10,2024-04-12,,,4.0,,Online,Montreal
+11,2024-05-22,Mouse,Accessories,3.0,499.99,Cash,Calgary
+12,2024-12-08,Laptop,,2.0,49.99,Debit Card,Vancouver
+13,2024-02-03,Laptop,,2.0,499.99,Online,Vancouver
+14,2024-02-26,Headphones,Electronics,4.0,999.99,Debit Card,Vancouver
+15,2024-05-29,Headphones,Accessories,4.0,19.99,Online,Vancouver
+16,2024-06-24,Mouse,Electronics,4.0,49.99,Online,Vancouver
+17,2024-12-24,,Accessories,5.0,49.99,,Calgary
+18,2024-05-21,Keyboard,Electronics,4.0,999.99,Debit Card,Montreal
+19,2024-03-06,Keyboard,,2.0,19.99,Cash,Montreal
+20,2024-01-30,Phone,Electronics,3.0,99.99,Credit Card,Montreal
+21,2024-01-17,Phone,Accessories,3.0,999.99,,Toronto
+22,2024-07-05,Phone,,3.0,49.99,,Montreal
+23,2024-03-04,Keyboard,,,999.99,,Toronto
+24,2024-10-23,Laptop,,4.0,499.99,,
+25,2024-09-09,,Accessories,5.0,99.99,Cash,Toronto
+26,2024-05-14,Phone,Electronics,3.0,,Online,Vancouver
+27,2024-09-07,Phone,,5.0,999.99,Online,
+28,2024-03-20,Mouse,Accessories,4.0,99.99,,Vancouver
+29,2024-05-01,,Accessories,2.0,49.99,Debit Card,
+30,2024-02-18,,,4.0,49.99,,Montreal
+31,2024-03-16,,,5.0,499.99,,Toronto
+32,2024-11-01,Phone,Accessories,2.0,999.99,Cash,Montreal
+33,2024-02-09,Phone,Electronics,5.0,19.99,,Calgary
+34,2024-07-12,Keyboard,,2.0,999.99,Debit Card,
+35,2024-07-08,,Accessories,5.0,99.99,,Toronto
+36,2024-03-16,Phone,Accessories,4.0,19.99,Cash,
+37,2024-06-09,Keyboard,Electronics,1.0,99.99,Debit Card,
+38,2024-06-11,Phone,,4.0,19.99,Credit Card,Montreal
+39,2024-02-12,Phone,,2.0,19.99,,Vancouver
+40,2024-07-22,Mouse,,5.0,999.99,Credit Card,Toronto
+41,2024-08-12,Phone,Electronics,1.0,49.99,Cash,
+42,2024-01-09,Mouse,Electronics,2.0,99.99,Cash,Vancouver
+43,2024-06-01,Headphones,,4.0,,Debit Card,
+44,2024-07-17,Phone,Electronics,5.0,499.99,Debit Card,Toronto
+45,2024-02-28,Keyboard,Electronics,,49.99,,
+46,2024-03-22,,Electronics,5.0,,Online,Vancouver
+47,2024-09-15,Mouse,,,99.99,Debit Card,Vancouver
+48,2024-09-16,,Electronics,5.0,499.99,Online,Vancouver
+49,2024-08-02,Mouse,Accessories,5.0,499.99,,Toronto
+50,2024-02-04,Keyboard,Accessories,,49.99,,Vancouver
+51,2024-02-12,Keyboard,Electronics,4.0,99.99,Online,Montreal
+52,2024-04-12,,,2.0,49.99,,Vancouver
+53,2024-09-05,Laptop,Accessories,2.0,499.99,Credit Card,Toronto
+54,2024-12-04,Laptop,Accessories,,19.99,Debit Card,Toronto
+55,2024-10-17,,,5.0,19.99,Cash,Calgary
+56,2024-02-16,Headphones,Electronics,1.0,999.99,,Vancouver
+57,2024-06-18,Laptop,,2.0,49.99,Debit Card,Montreal
+58,2024-08-25,Keyboard,Accessories,5.0,,Debit Card,Calgary
+59,2024-08-13,Headphones,Electronics,,,Online,Calgary
+60,2024-11-20,Headphones,Accessories,5.0,49.99,Cash,Toronto
+61,2024-11-15,Mouse,Electronics,,19.99,,Vancouver
+62,2024-01-09,Keyboard,Electronics,5.0,499.99,Credit Card,
+63,2024-11-25,Laptop,,4.0,99.99,Cash,Montreal
+64,2024-10-26,Phone,Electronics,1.0,499.99,,Montreal
+65,2024-09-09,Headphones,Electronics,5.0,499.99,Cash,Vancouver
+66,2024-07-24,,Accessories,3.0,999.99,Debit Card,Montreal
+67,2024-02-08,,Electronics,,49.99,Cash,Calgary
+68,2024-01-18,,Accessories,5.0,999.99,,Calgary
+69,2024-01-25,Headphones,,2.0,99.99,Credit Card,
+70,2024-12-27,,Accessories,3.0,499.99,Online,Calgary
+71,2024-02-13,Phone,,,499.99,,Vancouver
+72,2024-09-10,Laptop,,,999.99,Online,Toronto
+73,2024-09-03,,,5.0,499.99,Cash,Toronto
+74,2024-02-29,Laptop,Electronics,1.0,999.99,,
+75,2024-03-22,Headphones,Electronics,,99.99,Online,Vancouver
+76,2024-08-26,,Electronics,4.0,19.99,,Montreal
+77,2024-12-13,Mouse,Electronics,5.0,19.99,Cash,Calgary
+78,2024-11-09,,Accessories,4.0,49.99,Cash,Toronto
+79,2024-05-24,Mouse,Accessories,2.0,,Credit Card,Calgary
+80,2024-05-11,Keyboard,Electronics,4.0,19.99,Credit Card,
+81,2024-10-18,Phone,Electronics,4.0,99.99,Credit Card,Toronto
+82,2024-01-17,Keyboard,Accessories,2.0,,Cash,Vancouver
+83,2024-06-28,Laptop,,4.0,499.99,Credit Card,Vancouver
+84,2024-11-18,Mouse,Electronics,5.0,,Cash,
+85,2024-08-15,Headphones,,1.0,49.99,Debit Card,Montreal
+86,2024-09-08,Laptop,Accessories,,,Cash,Toronto
+87,2024-05-18,Laptop,Electronics,,499.99,Cash,Toronto
+88,2024-05-23,Laptop,,,99.99,Cash,Vancouver
+89,2024-05-18,Laptop,Electronics,,999.99,Debit Card,Montreal
+90,2024-10-24,Laptop,Electronics,1.0,499.99,Online,Toronto
+91,2024-02-10,,,2.0,99.99,Cash,Calgary
+92,2024-11-04,,Electronics,3.0,999.99,Online,Calgary
+93,2024-02-28,Mouse,,1.0,49.99,Debit Card,Toronto
+94,2024-01-21,Headphones,Accessories,2.0,99.99,Cash,Toronto
+95,2024-03-12,Phone,,3.0,19.99,Credit Card,Calgary
+96,2024-04-20,Mouse,Accessories,5.0,,Cash,
+97,2024-07-25,Phone,Accessories,3.0,,Debit Card,Calgary
+98,2024-12-21,Keyboard,Accessories,4.0,999.99,Cash,Calgary
+99,2024-04-03,,Electronics,1.0,499.99,,Vancouver
+100,2024-03-02,Headphones,Accessories,5.0,,Debit Card,
+101,2024-01-07,Mouse,Accessories,5.0,49.99,Cash,Vancouver
+102,2024-01-28,Keyboard,Accessories,2.0,499.99,Debit Card,Montreal
+103,2024-07-02,,Electronics,4.0,19.99,Credit Card,Calgary
+104,2024-05-10,Laptop,,1.0,99.99,Debit Card,Toronto
+105,2024-10-05,Keyboard,Electronics,2.0,499.99,Credit Card,Montreal
+106,2024-08-23,Laptop,Accessories,3.0,499.99,Online,Vancouver
+107,2024-03-07,Laptop,Accessories,1.0,499.99,Credit Card,Vancouver
+108,2024-03-28,Keyboard,Electronics,2.0,49.99,,Calgary
+109,2024-07-16,Headphones,Electronics,2.0,,Online,Toronto
+110,2024-06-20,,Electronics,,49.99,Debit Card,
+111,2024-08-19,Keyboard,,5.0,99.99,Debit Card,Toronto
+112,2024-07-27,Headphones,Accessories,5.0,99.99,Debit Card,
+113,2024-08-29,Laptop,Accessories,2.0,499.99,,Toronto
+114,2024-05-29,,Accessories,,49.99,Online,Calgary
+115,2024-04-02,Keyboard,Electronics,3.0,49.99,Online,Calgary
+116,2024-09-22,Laptop,,2.0,999.99,Credit Card,Calgary
+117,2024-07-04,,Accessories,1.0,,Cash,Calgary
+118,2024-12-15,,Electronics,2.0,49.99,Cash,
+119,2024-01-01,Laptop,,,,Cash,Toronto
+120,2024-04-24,Mouse,Accessories,4.0,999.99,,Vancouver
+121,2024-01-01,Keyboard,Electronics,,49.99,,Montreal
+122,2024-04-02,Laptop,,3.0,999.99,Cash,Vancouver
+123,2024-02-17,Laptop,,5.0,499.99,Credit Card,Montreal
+124,2024-03-10,Laptop,Accessories,3.0,499.99,Debit Card,Toronto
+125,2024-10-02,Keyboard,Electronics,,,Online,Toronto
+126,2024-06-25,Keyboard,Electronics,3.0,499.99,Cash,Calgary
+127,2024-08-29,,Electronics,3.0,,Debit Card,Calgary
+128,2024-10-25,Headphones,Accessories,5.0,,Debit Card,Vancouver
+129,2024-10-26,Mouse,Electronics,2.0,49.99,Online,
+130,2024-12-25,,Accessories,4.0,19.99,Online,Vancouver
+131,2024-09-08,Mouse,,,499.99,Cash,Montreal
+132,2024-09-11,Laptop,Accessories,4.0,49.99,Credit Card,Toronto
+133,2024-03-30,Phone,Electronics,5.0,19.99,Debit Card,Toronto
+134,2024-06-03,Keyboard,Accessories,5.0,49.99,Debit Card,Toronto
+135,2024-04-21,Phone,Accessories,5.0,19.99,Credit Card,Toronto
+136,2024-05-07,,Electronics,2.0,49.99,Debit Card,Montreal
+137,2024-12-24,Laptop,Electronics,3.0,49.99,Cash,Toronto
+138,2024-04-15,Headphones,,1.0,49.99,Cash,
+139,2024-11-22,,Accessories,3.0,,Cash,Toronto
+140,2024-08-05,Headphones,,,49.99,Credit Card,
+141,2024-09-14,Phone,,3.0,19.99,,Montreal
+142,2024-01-08,Mouse,Electronics,2.0,499.99,Debit Card,Toronto
+143,2024-06-17,Phone,,4.0,49.99,,Calgary
+144,2024-12-16,Mouse,Electronics,3.0,19.99,Online,Toronto
+145,2024-09-20,Mouse,Electronics,1.0,999.99,Online,Montreal
+146,2024-11-22,Keyboard,Electronics,4.0,19.99,Online,
+147,2024-10-08,Mouse,Accessories,,,Debit Card,Calgary
+148,2024-05-31,Mouse,Accessories,4.0,19.99,,Toronto
+149,2024-01-10,Phone,Electronics,2.0,,Debit Card,
+150,2024-01-31,Mouse,,3.0,49.99,Debit Card,Vancouver
+151,2024-03-17,Laptop,Accessories,4.0,999.99,Credit Card,
+152,2024-06-02,Keyboard,,4.0,499.99,Online,Vancouver
+153,2024-09-07,Headphones,,1.0,999.99,Online,Vancouver
+154,2024-02-18,Phone,,3.0,,Debit Card,Montreal
+155,2024-06-23,,Electronics,3.0,49.99,Cash,Toronto
+156,2024-01-15,Keyboard,Electronics,,499.99,Debit Card,Montreal
+157,2024-10-14,Phone,,3.0,99.99,Credit Card,Calgary
+158,2024-09-25,Mouse,Accessories,4.0,19.99,Debit Card,
+159,2024-05-17,Laptop,Electronics,4.0,,Credit Card,Montreal
+160,2024-10-20,,Electronics,1.0,99.99,Online,Calgary
+161,2024-11-13,Laptop,,4.0,499.99,Debit Card,Toronto
+162,2024-06-16,Mouse,,1.0,49.99,Online,
+163,2024-04-23,Keyboard,,4.0,49.99,,Montreal
+164,2024-07-17,Keyboard,Accessories,2.0,49.99,,Montreal
+165,2024-07-17,Keyboard,Electronics,5.0,499.99,,Vancouver
+166,2024-11-25,Mouse,,,49.99,Online,Vancouver
+167,2024-08-12,Laptop,Electronics,3.0,99.99,Cash,
+168,2024-09-21,Phone,Electronics,2.0,999.99,Debit Card,Montreal
+169,2024-07-24,Mouse,Electronics,,19.99,Online,Toronto
+170,2024-08-12,Keyboard,,5.0,19.99,Online,Vancouver
+171,2024-03-07,Phone,Electronics,4.0,,,
+172,2024-07-06,,Accessories,,999.99,,Vancouver
+173,2024-08-12,Mouse,Accessories,,499.99,Online,Vancouver
+174,2024-09-30,Headphones,Accessories,5.0,19.99,Online,Vancouver
+175,2024-05-10,Headphones,,2.0,499.99,Cash,Calgary
+176,2024-03-05,Mouse,,,49.99,Debit Card,Calgary
+177,2024-07-17,Mouse,,2.0,49.99,Debit Card,Montreal
+178,2024-03-02,Laptop,,4.0,99.99,,Calgary
+179,2024-03-28,,Accessories,5.0,99.99,Online,Calgary
+180,2024-05-10,Laptop,Accessories,5.0,,Online,Montreal
+181,2024-04-24,Keyboard,Electronics,3.0,19.99,Cash,
+182,2024-03-23,Keyboard,Electronics,4.0,99.99,Credit Card,Toronto
+183,2024-02-08,Keyboard,Electronics,2.0,19.99,Credit Card,Montreal
+184,2024-01-16,Laptop,Accessories,,99.99,Online,Vancouver
+185,2024-08-26,,Accessories,4.0,999.99,Debit Card,
+186,2024-06-03,Keyboard,Electronics,4.0,99.99,,Vancouver
+187,2024-05-02,,Accessories,4.0,499.99,Debit Card,Vancouver
+188,2024-04-19,Laptop,,2.0,99.99,Cash,Montreal
+189,2024-08-17,Phone,Electronics,4.0,99.99,Credit Card,Vancouver
+190,2024-07-03,Phone,Accessories,5.0,49.99,Cash,Montreal
+191,2024-07-15,Mouse,Electronics,2.0,19.99,Online,
+192,2024-09-10,Headphones,Accessories,1.0,49.99,,Toronto
+193,2024-02-22,Phone,Accessories,,,Online,Vancouver
+194,2024-06-02,Phone,Accessories,3.0,49.99,,Toronto
+195,2024-06-02,Mouse,Electronics,3.0,99.99,Debit Card,Calgary
+196,2024-01-12,Keyboard,Electronics,3.0,49.99,Credit Card,Montreal
+197,2024-03-21,Headphones,Electronics,5.0,99.99,Cash,Vancouver
+198,2024-08-29,Keyboard,Accessories,4.0,99.99,Online,Toronto
+199,2024-07-14,Mouse,Electronics,1.0,,Online,Calgary
+200,2024-01-03,,,5.0,999.99,Credit Card,Montreal
+201,2024-01-08,Mouse,Electronics,2.0,,Cash,Calgary
+202,2024-06-01,Keyboard,,4.0,19.99,Credit Card,Vancouver
+203,2024-11-11,Headphones,Accessories,,19.99,Cash,
+204,2024-09-08,Mouse,Electronics,1.0,,Debit Card,Toronto
+205,2024-06-05,,,2.0,19.99,,Montreal
+206,2024-02-23,Mouse,Electronics,3.0,19.99,Credit Card,Montreal
+207,2024-04-05,Phone,Electronics,,49.99,Credit Card,Vancouver
+208,2024-07-17,Keyboard,Accessories,5.0,49.99,Online,Toronto
+209,2024-07-03,Headphones,,3.0,49.99,Debit Card,Calgary
+210,2024-05-19,Laptop,Electronics,5.0,49.99,Cash,Vancouver
+211,2024-06-16,Phone,,3.0,49.99,Cash,Montreal
+212,2024-05-01,Keyboard,,,99.99,Cash,
+213,2024-12-24,Keyboard,Accessories,2.0,19.99,,
+214,2024-08-02,Laptop,Accessories,4.0,19.99,Credit Card,Vancouver
+215,2024-08-25,Mouse,Accessories,1.0,49.99,Credit Card,Vancouver
+216,2024-01-03,,Electronics,4.0,,Cash,Montreal
+217,2024-07-14,,Accessories,3.0,99.99,Online,Montreal
+218,2024-03-16,Mouse,Accessories,5.0,99.99,Online,Vancouver
+219,2024-11-05,Mouse,,1.0,19.99,Debit Card,Vancouver
+220,2024-10-14,Keyboard,,,19.99,Debit Card,Calgary
+221,2024-02-21,,Accessories,5.0,,Credit Card,Vancouver
+222,2024-09-16,Keyboard,,2.0,,Cash,Calgary
+223,2024-08-12,Keyboard,Electronics,3.0,19.99,Online,Vancouver
+224,2024-10-11,Keyboard,,2.0,49.99,Online,
+225,2024-05-28,Laptop,,1.0,,Cash,Vancouver
+226,2024-11-12,Keyboard,Electronics,,49.99,Online,
+227,2024-09-15,Headphones,,5.0,49.99,Debit Card,Montreal
+228,2024-11-08,Phone,,5.0,,,Vancouver
+229,2024-10-25,Mouse,Accessories,,,,Calgary
+230,2024-08-15,,Electronics,4.0,99.99,,Toronto
+231,2024-10-17,Mouse,Electronics,2.0,99.99,Online,Vancouver
+232,2024-06-23,,Electronics,4.0,,Online,Toronto
+233,2024-09-05,Headphones,Accessories,1.0,999.99,Debit Card,Toronto
+234,2024-10-18,Phone,Electronics,3.0,,,Calgary
+235,2024-11-10,Laptop,,2.0,99.99,Cash,Calgary
+236,2024-05-21,Headphones,Electronics,5.0,19.99,Online,Montreal
+237,2024-02-07,Keyboard,Electronics,2.0,99.99,Debit Card,Calgary
+238,2024-03-11,Laptop,Accessories,1.0,99.99,Debit Card,Calgary
+239,2024-05-13,,Electronics,4.0,49.99,,Toronto
+240,2024-11-21,,,4.0,,,
+241,2024-10-19,,Accessories,5.0,99.99,Debit Card,Calgary
+242,2024-11-28,Laptop,Electronics,4.0,,Online,Toronto
+243,2024-05-23,Headphones,Accessories,2.0,,,Calgary
+244,2024-10-18,Headphones,Electronics,5.0,999.99,,Calgary
+245,2024-02-12,,Accessories,2.0,49.99,Online,Montreal
+246,2024-04-18,Phone,,5.0,999.99,Online,Toronto
+247,2024-06-28,Phone,,4.0,49.99,Online,Montreal
+248,2024-11-28,Laptop,Electronics,2.0,49.99,Debit Card,Montreal
+249,2024-05-08,Laptop,,,499.99,Cash,Vancouver
+250,2024-11-21,Headphones,,1.0,499.99,Online,Calgary
+251,2024-12-09,Phone,Accessories,3.0,19.99,,
+252,2024-06-06,Phone,Accessories,2.0,,,Montreal
+253,2024-01-02,Keyboard,Electronics,,99.99,Cash,Montreal
+254,2024-11-28,,,4.0,49.99,Cash,Montreal
+255,2024-08-18,Headphones,Accessories,,99.99,Cash,Vancouver
+256,2024-09-02,Laptop,,1.0,99.99,Credit Card,Toronto
+257,2024-05-16,Headphones,Electronics,4.0,999.99,Online,Montreal
+258,2024-12-01,Mouse,Accessories,2.0,,Online,Vancouver
+259,2024-04-25,Mouse,Electronics,,999.99,Debit Card,Calgary
+260,2024-11-19,Mouse,,2.0,,Debit Card,Montreal
+261,2024-11-10,Phone,Accessories,4.0,49.99,Debit Card,Vancouver
+262,2024-11-25,Phone,Electronics,3.0,19.99,Online,Vancouver
+263,2024-11-05,Keyboard,Accessories,1.0,99.99,Debit Card,Vancouver
+264,2024-12-01,,Electronics,4.0,19.99,Debit Card,Calgary
+265,2024-07-23,Laptop,Electronics,1.0,,Debit Card,Toronto
+266,2024-11-25,Keyboard,Accessories,,49.99,Debit Card,Toronto
+267,2024-08-04,,,3.0,499.99,Online,Vancouver
+268,2024-02-28,Keyboard,Accessories,,99.99,Credit Card,Montreal
+269,2024-11-15,Keyboard,Accessories,5.0,499.99,Online,
+270,2024-12-19,Headphones,Electronics,4.0,499.99,Debit Card,
+271,2024-07-07,Phone,Electronics,2.0,99.99,Credit Card,Toronto
+272,2024-09-17,Laptop,,4.0,19.99,Cash,Toronto
+273,2024-10-23,Phone,Electronics,5.0,999.99,Cash,
+274,2024-04-01,Headphones,Electronics,2.0,49.99,,Toronto
+275,2024-03-10,,Electronics,4.0,49.99,Credit Card,Vancouver
+276,2024-06-23,Mouse,,3.0,49.99,Debit Card,Toronto
+277,2024-09-19,Headphones,Electronics,3.0,99.99,Credit Card,Toronto
+278,2024-01-07,Phone,,1.0,49.99,Cash,Vancouver
+279,2024-04-05,,,5.0,499.99,Cash,
+280,2024-11-22,Phone,Electronics,1.0,999.99,Cash,Calgary
+281,2024-12-15,Mouse,,3.0,999.99,,Montreal
+282,2024-01-31,Keyboard,Accessories,3.0,99.99,Cash,Calgary
+283,2024-02-26,Keyboard,Electronics,2.0,99.99,Online,Toronto
+284,2024-01-31,Mouse,,1.0,99.99,Debit Card,
+285,2024-10-30,Keyboard,Electronics,1.0,99.99,,Montreal
+286,2024-06-26,Mouse,,1.0,49.99,Debit Card,
+287,2024-01-18,Mouse,Accessories,1.0,19.99,Cash,Calgary
+288,2024-06-24,Headphones,Electronics,1.0,49.99,Online,Vancouver
+289,2024-12-06,Mouse,Accessories,4.0,,Debit Card,Vancouver
+290,2024-02-10,Headphones,,1.0,19.99,Online,Calgary
+291,2024-07-15,Laptop,Electronics,3.0,999.99,,
+292,2024-09-07,Keyboard,Electronics,4.0,499.99,Cash,
+293,2024-09-30,Phone,Electronics,1.0,49.99,Cash,Calgary
+294,2024-06-14,Phone,,,999.99,Debit Card,
+295,2024-10-07,Headphones,Electronics,5.0,499.99,Credit Card,Montreal
+296,2024-06-10,Keyboard,Accessories,4.0,99.99,,Vancouver
+297,2024-06-16,Keyboard,Electronics,3.0,499.99,,Toronto
+298,2024-08-08,,,4.0,49.99,Debit Card,Calgary
+299,2024-05-19,Laptop,Electronics,2.0,999.99,Cash,Vancouver
+300,2024-06-15,Mouse,,2.0,49.99,,Vancouver
